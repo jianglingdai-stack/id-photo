@@ -1,0 +1,134 @@
+{
+  "_comment": "head_ratio=头部(头顶到下巴)占成片高度；top_margin=头顶留白；head_factor=头部/人脸框(约1.5)。数值偏大则肩部被挤出画面。",
+  "specs": {
+    "一寸": {
+      "w": 25,
+      "h": 35,
+      "head_ratio": 0.72,
+      "top_margin": 0.08,
+      "head_factor": 1.5
+    },
+    "二寸": {
+      "w": 35,
+      "h": 49,
+      "head_ratio": 0.58,
+      "top_margin": 0.09,
+      "head_factor": 1.5
+    },
+    "小二寸": {
+      "w": 35,
+      "h": 45,
+      "head_ratio": 0.63,
+      "top_margin": 0.09,
+      "head_factor": 1.5
+    },
+    "大一寸": {
+      "w": 33,
+      "h": 48,
+      "head_ratio": 0.6,
+      "top_margin": 0.09,
+      "head_factor": 1.5
+    },
+    "护照": {
+      "w": 33,
+      "h": 48,
+      "head_ratio": 0.58,
+      "top_margin": 0.1,
+      "head_factor": 1.5
+    },
+    "美签": {
+      "w": 51,
+      "h": 51,
+      "head_ratio": 0.55,
+      "top_margin": 0.1,
+      "head_factor": 1.5
+    },
+    "驾照": {
+      "w": 22,
+      "h": 32,
+      "head_ratio": 0.72,
+      "top_margin": 0.08,
+      "head_factor": 1.5
+    },
+    "社保卡": {
+      "w": 26,
+      "h": 32,
+      "head_ratio": 0.68,
+      "top_margin": 0.08,
+      "head_factor": 1.5
+    }
+  },
+  "backgrounds": {
+    "white": [
+      255,
+      255,
+      255
+    ],
+    "red": [
+      214,
+      31,
+      45
+    ],
+    "deep_red": [
+      176,
+      24,
+      35
+    ],
+    "blue": [
+      67,
+      142,
+      219
+    ],
+    "deep_blue": [
+      26,
+      79,
+      156
+    ],
+    "light_blue": [
+      138,
+      184,
+      226
+    ],
+    "gray": [
+      200,
+      205,
+      210
+    ],
+    "light_gray": [
+      232,
+      234,
+      237
+    ],
+    "green": [
+      46,
+      125,
+      50
+    ],
+    "gradient_blue": {
+      "from": [
+        170,
+        205,
+        238
+      ],
+      "to": [
+        40,
+        105,
+        175
+      ]
+    }
+  },
+  "paper": {
+    "6寸": {
+      "w": 152,
+      "h": 102
+    },
+    "5寸": {
+      "w": 127,
+      "h": 89
+    },
+    "A4": {
+      "w": 210,
+      "h": 297
+    }
+  }
+}

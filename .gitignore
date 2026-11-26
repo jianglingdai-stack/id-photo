@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.DS_Store
+out/
+*.log
+
+# 编译产物（各平台自行编译）
+tools/cutout
+
+# 测试输出
+demos/demo-*.jpg
+demos/demo-*.png
+demos/sample-no-face.jpg

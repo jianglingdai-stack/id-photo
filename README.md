@@ -2,6 +2,10 @@
 
 命令行证件照工具：抠图 · 换底色 · 按规格裁切 · 排版打印。**全程本机处理，照片不上传。**
 
+![演示](docs/demo.png)
+
+> 上图由 `tools/make_demo.py` 生成：插画人像是程序绘制的，四张图都是工具的真实输出。
+
 抠图用 macOS 内置的 **Vision 框架**，不下载模型、不联网；证件照规格、头部定位、边缘去白边都是确定性代码。
 
 ## 特性
@@ -121,6 +125,8 @@ id-photo/
 ├── requirements.txt
 ├── specs/specs.json        规格、底色、相纸
 ├── tools/cutout.swift      抠图 + 人脸定位（Swift，需编译）
+├── tools/make_demo.py      生成上图的演示脚本
+├── docs/demo.png           演示图
 └── idphoto/
     ├── core.py             抠图 / 合成 / 排版 / 去白边
     └── cli.py              命令行
